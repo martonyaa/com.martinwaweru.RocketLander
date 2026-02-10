@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.martinwaweru.RocketLander</id>
+
+  <name>Rocket Lander</name>
+  <summary>Physics-based rocket landing game</summary>
+
+  <description>
+    <p>
+      Rocket Lander is an arcade-style game where players carefully control
+      a rocket to land safely across multiple challenging levels.
+    </p>
+  </description>
+
+  <developer_name>Martin Waweru</developer_name>
+
+  <launchable type="desktop-id">RocketLander.desktop</launchable>
+
+  <content_rating type="oars-1.1"/>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Proprietary</project_license>
+
+  <categories>
+    <category>Game</category>
+    <category>ArcadeGame</category>
+  </categories>
+</component>
